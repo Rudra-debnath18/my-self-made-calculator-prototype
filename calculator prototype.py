@@ -6,7 +6,7 @@ print("do you want to add or subtract ?")
 add = A + B 
 sub = A - B
 
-order =input("add or sub :")
+order =input("add or sub :").lower()
 
 if order == "add":
     print(add)
