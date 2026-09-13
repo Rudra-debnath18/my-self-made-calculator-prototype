@@ -1,22 +1,22 @@
 A = float(input("Enter your first number :"))
 B = float(input("Enter your second number :"))
 
-print("do you want to add(add) or subtract(sub) ?")
+print("Do you want to add(+),sub(-),multiply(*)div(/)")
 
-add = A + B 
-sub = A - B
-mul = A*B
-div = A/B
-order =input("add or sub :").lower()
+order =input("Enter operation: ")
 
-if order == "add":
-    print(add)
+if order == "+":
+    print(A + B)
 
-elif order =="mul": 
-    print(mul)
+elif order =="*": 
+    print(A * B)
 
-if order =="div":
-    print(div)
-
-elif order =="sub":
-    print(sub)
+elif order =="-":
+    print(A - B)
+    
+elif order =="/":
+    if B == 0:
+        print("invalid operation")
+    else:
+        print(A/B)
+  
